@@ -42,44 +42,4 @@ After his death, Moses was buried by God Himself, who kept his grave hidden. In 
 </div>
 </details>
 
-<details class="theme" style="--img:url(/jonah-cover.jpg)">
-<summary><span class="theme-img"></span><span class="theme-text"><span class="theme-kicker">Theme</span><span class="theme-title">Chaos and the God of order</span><span class="theme-teaser">Storms, sea monsters and the God who rules over them all.</span><span class="theme-more">Read more</span></span></summary>
-<div class="theme-body">
-
-In the ancient world, the sea stood for chaos, and the sea monster Leviathan was its symbol. Job, in his despair, wishes that Leviathan would be woken up (Job 3:8). Jonah is swallowed by a *kētos*, a sea monster, and thrown into the deep. But in both books, God shows that He rules over the chaos. He made Leviathan (Job 41), He commands the storm and the fish (Jonah 1–2), and one day He will defeat the dragon in the sea for good (Isaiah 27:1).
-
-<p class="theme-links"><a href="/studies/the-book-of-job/">Job</a><a href="/studies/the-book-of-jonah/">Jonah</a></p>
-</div>
-</details>
-
-<details class="theme" style="--img:url(/theme-heart.jpg)">
-<summary><span class="theme-img"></span><span class="theme-text"><span class="theme-kicker">Theme</span><span class="theme-title">Where your heart is</span><span class="theme-teaser">What we hold on to, and what holds on to us.</span><span class="theme-more">Read more</span></span></summary>
-<div class="theme-body">
-
-Lot's wife looked back because her heart was still in Sodom. The Israelites turned back to Egypt in their hearts. Job, on the other hand, loved God for who He is, not for what He gave. "Where your treasure is, there your heart will be also" (Matthew 6:21).
-
-<p class="theme-links"><a href="/studies/dont-look-back/">Don't Look Back</a><a href="/studies/the-book-of-job/">Job</a></p>
-</div>
-</details>
-
-<details class="theme" style="--img:url(/job-cover.jpg)">
-<summary><span class="theme-img"></span><span class="theme-text"><span class="theme-kicker">Theme</span><span class="theme-title">A Redeemer who pays the ransom</span><span class="theme-teaser">How the Old Testament already points to Jesus.</span><span class="theme-more">Read more</span></span></summary>
-<div class="theme-body">
-
-Long before Jesus was born, the Old Testament already points to Him. Job clings to his *go'el*, his Redeemer (Job 19:25). Elihu speaks of a mediator who finds a ransom (Job 33:23–24). And Jesus Himself says that Jonah, three days in the depths, is a sign of Him (Matthew 12:40).
-
-<p class="theme-links"><a href="/studies/the-book-of-job/">Job</a><a href="/studies/the-book-of-jonah/">Jonah</a></p>
-</div>
-</details>
-
-<details class="theme" style="--img:url(/manna-cover.jpg)">
-<summary><span class="theme-img"></span><span class="theme-text"><span class="theme-kicker">Theme</span><span class="theme-title">Faithful every morning</span><span class="theme-teaser">A God who keeps providing, even when His people complain.</span><span class="theme-more">Read more</span></span></summary>
-<div class="theme-body">
-
-The manna kept falling for forty years: after the golden calf, after Korah's rebellion, after the people called it worthless bread. God did not withhold their daily bread. And in Jesus, the Bread of Life, He still comes to us every day, even when we have messed up.
-
-<p class="theme-links"><a href="/plans/">The Hidden Manna</a></p>
-</div>
-</details>
-
 </div>

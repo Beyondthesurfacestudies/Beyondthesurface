@@ -16,9 +16,13 @@ The Bible is one story. When you dig into one book, you keep finding threads tha
 
 This story goes so much deeper than it seems at first sight. Because isn't this a really harsh punishment? After forty years of faithful service, Moses strikes a rock twice instead of speaking to it, and because of that he is not allowed to enter the promised land.
 
-In 1 Corinthians 10:4 we read: "They all drank the same spiritual drink. For they drank of a spiritual rock that followed them, and the rock was Christ."
+In 1 Corinthians 10:4 we read:
 
-Forty years earlier, when the people were thirsty for the first time, God told Moses to strike the rock, so that water would come out of it (Exodus 17:6). This rock, which stands for Christ, had to be struck to free the people from their thirst. It is a foreshadowing of the sacrifice Jesus would make on the cross, so many centuries after Moses: He is the living water, so that no one would ever be thirsty again. Think also of Revelation 22:17: "He who is thirsty, let him come. He who desires, let him take the water of life freely."
+> "They all drank the same spiritual drink. For they drank of a spiritual rock that followed them, and the rock was Christ." (1 Corinthians 10:4)
+
+Forty years earlier, when the people were thirsty for the first time, God told Moses to strike the rock, so that water would come out of it (Exodus 17:6). This rock, which stands for Christ, had to be struck to free the people from their thirst. It is a foreshadowing of the sacrifice Jesus would make on the cross, so many centuries after Moses: He is the living water, so that no one would ever be thirsty again. Think also of Revelation 22:17:
+
+> "He who is thirsty, let him come. He who desires, let him take the water of life freely." (Revelation 22:17)
 
 Now, forty years later, God tells Moses: *speak* to the rock. The symbolism is beautiful. Jesus has already been struck for our sin, and that doesn't need to happen again. Since Jesus' sacrifice, there is grace, and all we need to do is speak to receive His living water. A powerful look ahead to His sacrifice.
 

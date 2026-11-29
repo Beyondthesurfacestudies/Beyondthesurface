@@ -306,3 +306,6 @@ h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.15; c
 .theme-noimg .theme-img::after { display: none; }
 .theme-img-label { font: italic 1.4rem var(--display); color: var(--gold-soft); letter-spacing: .04em; }
 .theme-typo .theme-img::after { display: none; }
+.prose .theme-body blockquote { margin: 1.2rem 0; padding: 1rem 1.2rem; font-size: 1.08rem; background: var(--paper); }
+.theme[open] { grid-column: 1 / -1; }
+.theme[open] .theme-body { max-width: 760px; margin-left: auto; margin-right: auto; }

@@ -6,6 +6,8 @@ God's Word is so ingenious, with so many layers. Every time, I'm amazed when I d
 
 In short: I never get tired of reading it, and I'd love to take you along and share what stands out to me in the Bible.
 
+<div class="about-photo"><img src="/about-photo.jpg" alt="Charlotte" width="400" height="400" draggable="false" oncontextmenu="return false;"></div>
+
 ## Dig deeper yourself
 
 Curious which Bibles, tools and books I use? Have a look at [my toolbox](/toolbox/).

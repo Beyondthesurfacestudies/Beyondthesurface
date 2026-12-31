@@ -39,7 +39,7 @@ Prefer to read it in English? The full study is here on the site: [Job: Where Is
 
 Lot's wife looked back, and Jesus tells us to remember her. A plan about where our hearts are, what we hold on to, and why we were made for a heavenly home.
 
-*Coming soon to the Bible App.*
+https://www.bible.com/reading-plans/82686-dont-look-back
 
 ## The Hidden Manna
 

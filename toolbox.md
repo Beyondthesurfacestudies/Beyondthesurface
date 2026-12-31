@@ -51,6 +51,8 @@ A scholar of the Bible and the ancient Near East, whose work helps me understand
 
 Deep, scholarly but very accessible episodes on the Old Testament and its ancient context, including the background of the book of Job.
 
+- **[The Bible Show](https://podcasts.apple.com/us/podcast/the-bible-show/id1470817868)** with Sam & Will
+                                                                                                                                                                 An enthusiastic and super informative podcast that's easy to get into, yet goes really deep.
 ---
 
 *Do you have a favorite tool or book for Bible study? I'd love to hear about it on [Instagram](https://www.instagram.com/beyond_the_surface_studies/).*
